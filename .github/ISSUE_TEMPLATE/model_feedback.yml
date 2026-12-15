@@ -1,0 +1,23 @@
+name: Feedback on a model
+description: A creature, resident or the player looks wrong or could look better
+labels: [model]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Id of the creature or resident (e.g. moss_puff)
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What should change
+      description: Mark it in a render or screenshot if you can. One point per line.
+    validations:
+      required: true
+  - type: input
+    id: pose
+    attributes:
+      label: Pose or animation
+      description: Where it shows, e.g. kneel_work at 2.0 s, walking, from behind

@@ -1,0 +1,41 @@
+name: Asset proposal
+description: Use a third-party model, texture, animation, sound or font
+labels: [asset]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only **CC0** assets (Poly Haven, ambientCG, Kenney, Quaternius CC0 packs). Fonts may use the **SIL Open Font
+        License**. No CC-BY, no QAL, no Patreon-only parts, nothing paid.
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to the asset or pack
+    validations:
+      required: true
+  - type: dropdown
+    id: licence
+    attributes:
+      label: Licence
+      options:
+        - CC0
+        - SIL Open Font License (fonts only)
+        - other (not allowed)
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What it is for
+      description: Where it appears in the game and what has to change to fit Style E
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The licence text is from the source itself (not a re-upload)
+          required: true
+        - label: The raw pack goes to `asset-sources` with origin and licence

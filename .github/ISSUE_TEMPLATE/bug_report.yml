@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in the game does not work or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead. A screenshot or short video says more than words.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to get there
+      description: Where in the world, time of day, what you did just before.
+      placeholder: |
+        1. Start a new game
+        2. Walk to …
+        3. …
+  - type: dropdown
+    id: build
+    attributes:
+      label: How you started the game
+      options:
+        - Godot editor (F5)
+        - Windows export (release)
+        - Windows export (debug, -DebugBuild)
+        - Linux export
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Commit (short hash) or date of the build
+  - type: input
+    id: machine
+    attributes:
+      label: Computer
+      description: Graphics card, renderer (Vulkan or OpenGL fallback), graphics level (F4), frame rate (F3)
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: From `%APPDATA%\Godot\app_userdata\Monster Collector\logs\`, or the console of the debug export
+      render: text
