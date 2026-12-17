@@ -20,4 +20,4 @@ Playable in tests: climbing, grappling hook, observing, catching, lab, lexicon, 
 In progress: the village, its residents and their stories. Planned: combat, more regions, the airship.
 PC first, consoles later. We will name dates only when we can keep them.
 
-Website and devlog (German): [brassbriar.niedermaier.bayern](https://brassbriar.niedermaier.bayern/)
+Website and devlog (English/German): [www.brassbriar.com](https://www.brassbriar.com)
